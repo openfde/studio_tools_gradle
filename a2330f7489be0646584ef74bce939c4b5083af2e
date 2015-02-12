@@ -1,0 +1,7 @@
+Code-Review+2: Raymond Chiu <chiur@google.com>
+Verified+1: Xavier Ducrohet <xav@google.com>
+Submitted-by: Xavier Ducrohet <xav@google.com>
+Submitted-at: Thu, 12 Feb 2015 23:21:07 +0000
+Reviewed-on: https://android-review.googlesource.com/132002
+Project: platform/tools/gradle
+Branch: refs/heads/studio-1.2-dev
